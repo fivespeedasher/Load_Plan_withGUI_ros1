@@ -1,0 +1,7 @@
+# python 3.8.5
+matplotlib
+numpy
+pandas
+PySide2
+Flask
+Flask-Cors  

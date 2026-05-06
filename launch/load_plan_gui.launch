@@ -1,0 +1,3 @@
+<launch>
+  <node name="load_plan_node" pkg="load_plan_with_gui" type="main.py" output="screen"/>
+</launch>
